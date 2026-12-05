@@ -1,0 +1,6 @@
+GOBP_term,Description,p3_ERRi_dn.pvalue,p3_PPARa_dn.pvalue,p3_PPARi_dn.pvalue
+GO:0008206,bile acid metabolic process,8.63E-05,0.000114913,0.003892738
+GO:0071466,cellular response to xenobiotic stimulus,1.96E-05,8.39E-07,0.001263343
+GO:0006631,fatty acid metabolic process,8.26E-11,1.79E-14,4.20E-06
+GO:0034308,primary alcohol metabolic process,7.68E-06,0.000251116,1.11E-05
+GO:0006805,xenobiotic metabolic process,1.29E-05,4.11E-07,0.000772311

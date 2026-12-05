@@ -1,0 +1,17 @@
+"Gene","p_value","count","Group","log_p_value"
+"Fosl2(bZIP)","1e-46",11.9,"down",46
+"AP-1(6ZIP)","1e-47",19.71,"down",47
+"Fra2(bZIP)","1e-50",15.26,"down",50
+"BATF(RZIP)","1e-51",18.71,"down",51
+"Atf3(bZIP)","1e-51",19.07,"down",51
+"Fos(bZIP)","1e-51",17.62,"down",51
+"JunB(bZIP)","1e-54",17.44,"down",54
+"Fra1(bZIP)/FOSL1","1e-54",17.35,"down",54
+"Erra(NR)","1e-18",38.41,"up",18
+"PPARE(NR)","1e-18",19.02,"up",18
+"Atf4(bZIP)","1e-21",10.23,"up",21
+"NFIL3(bZIP)","1e-24",14.86,"up",24
+"PPARa(NR)","1e-25",22.59,"up",25
+"HNF4a(NR)","1e-27",14.03,"up",27
+"HLF(BZIP)","1e-28",19.98,"up",28
+"CEBP(bZIP)","1e-30",20.69,"up",30

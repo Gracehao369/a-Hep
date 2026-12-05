@@ -1,0 +1,17 @@
+Gene,p_value,count,Group
+CEBP(bZIP),1e-30,20.69,up
+HLF(BZIP),1e-28,19.98,up
+HNF4a(NR),1e-27,14.03,up
+PPARa(NR),1e-25,22.59,up
+NFIL3(bZIP),1e-24,14.86,up
+Atf4(bZIP),1e-21,10.23,up
+PPARE(NR),1e-18,19.02,up
+Erra(NR),1e-18,38.41,up
+Fra1(bZIP)/FOSL1,1e-54,17.35,down
+JunB(bZIP),1e-54,17.44,down
+Fos(bZIP),1e-51,17.62,down
+Atf3(bZIP),1e-51,19.07,down
+BATF(RZIP),1e-51,18.71,down
+Fra2(bZIP),1e-50,15.26,down
+AP-1(6ZIP),1e-47,19.71,down
+Fosl2(bZIP),1e-46,11.90,down

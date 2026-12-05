@@ -1,0 +1,13 @@
+GOBP_term,Description,p1_rna_6C_up.pvalue,p1_atac_6C_up.pvalue,p2_combined_6C_up.pvalue,p3_ERRi_dn.significant,p3_PPARa_dn.significant,p3_PPARi_dn.significant
+GO:0006066,alcohol metabolic process,0.168992442,1.52E-10,0.001090379,TRUE,TRUE,TRUE
+GO:0008206,bile acid metabolic process,0.011263324,4.39E-05,0.00103595,TRUE,TRUE,TRUE
+GO:0048469,cell maturation,0.042251103,0.005559287,0.035489036,TRUE,TRUE,TRUE
+GO:0007043,cell-cell junction assembly,0.355002921,0.002955821,3.26E-05,TRUE,TRUE,TRUE
+GO:0030010,establishment of cell polarity,0.039783938,0.004298536,0.014273945,TRUE,TRUE,TRUE
+GO:0006631,fatty acid metabolic process,0.038407029,3.75E-14,0.000819917,TRUE,TRUE,TRUE
+GO:0045785,positive regulation of cell adhesion,0.092174981,0.007221971,0.000308024,TRUE,TRUE,TRUE
+GO:0034308,primary alcohol metabolic process,0.040360654,0.009345824,0.00487741,TRUE,TRUE,TRUE
+GO:1904251,regulation of bile acid metabolic process,0.001963166,0.042335781,0.002888145,TRUE,TRUE,TRUE
+GO:0019216,regulation of lipid metabolic process,0.297528387,8.59E-13,0.000598173,TRUE,TRUE,TRUE
+GO:0008202,steroid metabolic process,0.06241224,1.47E-13,0.000125842,TRUE,TRUE,TRUE
+GO:0006805,xenobiotic metabolic process,6.15E-06,4.04E-05,0.000235716,TRUE,TRUE,TRUE

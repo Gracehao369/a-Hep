@@ -1,0 +1,8 @@
+,GOBP_term,Description,p1_rna_6C_dn.pvalue,p1_atac_6C_dn.pvalue,p2_combined_6C_dn.pvalue,p3_fos_dox_up.pvalue,p3_fosL_dox_up.pvalue
+EMT,GO:0001837,epithelial to mesenchymal transition,1.01E-05,5.41E-05,2.76E-09,0.000232515,0.867418178
+ERK,GO:0043405,regulation of MAP kinase activity,2.90E-06,0.00773805,0.000125812,2.39E-09,0.963907248
+ERK,GO:0070371,ERK1 and ERK2 cascade,6.05E-12,0.011951485,0.000416473,7.03E-09,0.098782269
+ERK,GO:0070372,regulation of ERK1 and ERK2 cascade,2.75E-11,0.005373559,0.004051326,1.65E-08,0.113603112
+growth,GO:0010463,mesenchymal cell proliferation,0.00087775,0.003138554,0.001713729,0.209791945,NA
+growth,GO:0016049,cell growth,0.001555844,0.009551644,0.010644202,0.000434402,0.002250586
+TGF,GO:0007179,transforming growth factor beta receptor signaling pathway,3.34E-07,0.001283331,1.66E-07,3.95E-07,0.466399077

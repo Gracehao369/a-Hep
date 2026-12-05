@@ -1,0 +1,108 @@
+GOBP_term,Description,p1_rna_6C_up.pvalue,p1_atac_6C_up.pvalue,p2_combined_6C_up.pvalue,p3_ERRi_dn.significant,p3_PPARa_dn.significant,p3_PPARi_dn.significant
+GO:0046164,alcohol catabolic process,0.143798402,0.303937436,0.016406617,TRUE,TRUE,TRUE
+GO:0006066,alcohol metabolic process,0.168992442,1.52E-10,0.001090379,TRUE,TRUE,TRUE
+GO:0015721,bile acid and bile salt transport,0.289189318,0.029084882,0.000153937,TRUE,TRUE,TRUE
+GO:0006699,bile acid biosynthetic process,0.008723599,0.000412954,0.004071298,TRUE,TRUE,TRUE
+GO:0008206,bile acid metabolic process,0.011263324,4.39E-05,0.00103595,TRUE,TRUE,TRUE
+GO:0048469,cell maturation,0.042251103,0.005559287,0.035489036,TRUE,TRUE,TRUE
+GO:0007043,cell-cell junction assembly,0.355002921,0.002955821,3.26E-05,TRUE,TRUE,TRUE
+GO:0071398,cellular response to fatty acid,0.72324343,0.002027347,0.000442069,TRUE,TRUE,TRUE
+GO:0071466,cellular response to xenobiotic stimulus,1.23E-05,2.15E-05,0.000469638,TRUE,TRUE,TRUE
+GO:0002070,epithelial cell maturation,0.277933055,0.585335151,0.016679116,TRUE,TRUE,TRUE
+GO:0035088,establishment or maintenance of apical/basal cell polarity,0.826602322,0.089072514,0.031521856,TRUE,TRUE,TRUE
+GO:0061245,establishment or maintenance of bipolar cell polarity,0.826602322,0.089072514,0.031521856,TRUE,TRUE,TRUE
+GO:0007163,establishment or maintenance of cell polarity,0.122900709,0.000226475,0.015878145,TRUE,TRUE,TRUE
+GO:0045197,establishment or maintenance of epithelial cell apical/basal polarity,0.787763896,0.048520076,0.022917416,TRUE,TRUE,TRUE
+GO:0006068,ethanol catabolic process,0.581399799,0.20445235,0.012154814,TRUE,TRUE,TRUE
+GO:0006067,ethanol metabolic process,0.050317017,0.204807562,0.010372525,TRUE,TRUE,TRUE
+GO:0006633,fatty acid biosynthetic process,0.008494316,2.93E-06,0.011267048,TRUE,TRUE,TRUE
+GO:1901568,fatty acid derivative metabolic process,0.004657511,2.05E-05,0.044881264,TRUE,TRUE,TRUE
+GO:0006631,fatty acid metabolic process,0.038407029,3.75E-14,0.000819917,TRUE,TRUE,TRUE
+GO:0045926,negative regulation of growth,3.06E-06,0.057181796,0.003878244,TRUE,TRUE,TRUE
+GO:0043407,negative regulation of MAP kinase activity,0.405219984,0.80835361,0.001184297,TRUE,TRUE,TRUE
+GO:0043409,negative regulation of MAPK cascade,0.923279166,0.33674414,0.003049848,TRUE,TRUE,TRUE
+NA,negative regulation of transforming growth factor beta production,NA,NA,7.91E-05,TRUE,TRUE,TRUE
+GO:0030512,negative regulation of transforming growth factor beta receptor signaling pathway,0.823104862,0.650984009,0.002386301,TRUE,TRUE,TRUE
+GO:0045834,positive regulation of lipid metabolic process,0.12078908,2.82E-06,0.041694056,TRUE,TRUE,TRUE
+GO:0034310,primary alcohol catabolic process,0.657639166,0.337157957,0.022897714,TRUE,TRUE,TRUE
+GO:0034308,primary alcohol metabolic process,0.040360654,0.009345824,0.00487741,TRUE,TRUE,TRUE
+GO:1902930,regulation of alcohol biosynthetic process,0.620011919,0.000193532,0.007803227,TRUE,TRUE,TRUE
+GO:0070857,regulation of bile acid biosynthetic process,0.038384002,0.05288123,0.012154814,TRUE,TRUE,TRUE
+GO:1904251,regulation of bile acid metabolic process,0.001963166,0.042335781,0.002888145,TRUE,TRUE,TRUE
+GO:1903844,regulation of cellular response to transforming growth factor beta stimulus,0.325174201,0.419206844,0.001391406,TRUE,TRUE,TRUE
+GO:0019216,regulation of lipid metabolic process,0.297528387,8.59E-13,0.000598173,TRUE,TRUE,TRUE
+GO:0019218,regulation of steroid metabolic process,0.477292633,5.08E-05,0.001363886,TRUE,TRUE,TRUE
+GO:0042178,xenobiotic catabolic process,0.180144463,0.05288123,0.01921333,TRUE,TRUE,TRUE
+GO:0006805,xenobiotic metabolic process,6.15E-06,4.04E-05,0.000235716,TRUE,TRUE,TRUE
+NA,bile acid signaling pathway,NA,NA,0.009405626,TRUE,TRUE,TRUE
+GO:0016051,carbohydrate biosynthetic process,0.407070818,2.64E-06,0.001726478,TRUE,TRUE,TRUE
+GO:0046394,carboxylic acid biosynthetic process,0.000466397,2.28E-11,0.001893404,TRUE,TRUE,TRUE
+GO:1905039,carboxylic acid transmembrane transport,0.062169057,8.58E-05,0.014273945,TRUE,TRUE,TRUE
+GO:0046942,carboxylic acid transport,0.00410778,4.23E-11,1.36E-05,TRUE,TRUE,TRUE
+GO:0016049,cell growth,0.000555505,0.012113743,0.001062771,TRUE,TRUE,TRUE
+GO:0034329,cell junction assembly,0.00069172,0.000164478,1.34E-07,TRUE,TRUE,TRUE
+GO:0070586,cell-cell adhesion involved in gastrulation,0.552388374,0.383728405,0.012154814,TRUE,TRUE,TRUE
+GO:0044331,cell-cell adhesion mediated by cadherin,0.10417416,0.127122268,0.003641977,TRUE,TRUE,TRUE
+GO:0098742,cell-cell adhesion via plasma-membrane adhesion molecules,0.00011653,0.518810307,2.45E-08,TRUE,TRUE,TRUE
+GO:0045216,cell-cell junction organization,0.286541838,0.000189272,9.98E-05,TRUE,TRUE,TRUE
+GO:0007160,cell-matrix adhesion,0.043375092,0.000266897,0.0121379,TRUE,TRUE,TRUE
+GO:0071560,cellular response to transforming growth factor beta stimulus,0.061040742,0.068641925,7.99E-05,TRUE,TRUE,TRUE
+GO:0008203,cholesterol metabolic process,0.288292052,1.30E-10,0.00602119,TRUE,TRUE,TRUE
+GO:0010878,cholesterol storage,0.738156836,0.001317424,0.01921333,TRUE,TRUE,TRUE
+GO:0009581,detection of external stimulus,0.202986506,0.28088475,0.005341014,TRUE,TRUE,TRUE
+GO:0021700,developmental maturation,2.26E-07,0.006253044,0.001599941,TRUE,TRUE,TRUE
+GO:0050673,epithelial cell proliferation,0.001674824,0.053833362,5.84E-06,TRUE,TRUE,TRUE
+GO:0001837,epithelial to mesenchymal transition,0.001948063,0.015773519,6.71E-09,TRUE,TRUE,TRUE
+GO:0070371,ERK1 and ERK2 cascade,0.446850543,0.009119136,0.000200577,TRUE,TRUE,TRUE
+GO:0030010,establishment of cell polarity,0.039783938,0.004298536,0.014273945,TRUE,TRUE,TRUE
+GO:0085029,extracellular matrix assembly,0.153691393,0.095607363,0.000583451,TRUE,TRUE,TRUE
+GO:0070278,extracellular matrix constituent secretion,0.552388374,0.012844541,0.015315987,TRUE,TRUE,TRUE
+GO:0022617,extracellular matrix disassembly,0.002257713,0.16286372,0.0042016,TRUE,TRUE,TRUE
+GO:0030198,extracellular matrix organization,1.54E-18,0.000514829,5.85E-11,TRUE,TRUE,TRUE
+GO:0035337,fatty-acyl-CoA metabolic process,0.273397062,0.209047264,0.024990861,TRUE,TRUE,TRUE
+GO:0035329,hippo signaling,0.549298349,0.000419676,0.036021492,TRUE,TRUE,TRUE
+GO:0030073,insulin secretion,0.060889774,0.00258299,0.004365328,TRUE,TRUE,TRUE
+GO:0016042,lipid catabolic process,0.229131818,8.83E-08,0.0428404,TRUE,TRUE,TRUE
+GO:0001676,long-chain fatty acid metabolic process,0.000336992,4.99E-06,0.006439346,TRUE,TRUE,TRUE
+GO:0035338,long-chain fatty-acyl-CoA biosynthetic process,0.121238061,0.261922498,0.043101736,TRUE,TRUE,TRUE
+GO:0010463,mesenchymal cell proliferation,0.153691393,0.574570871,0.000426659,TRUE,TRUE,TRUE
+GO:0030308,negative regulation of cell growth,0.000573262,0.192652545,0.028260603,TRUE,TRUE,TRUE
+GO:0050680,negative regulation of epithelial cell proliferation,0.002152409,0.252543712,0.030481037,TRUE,TRUE,TRUE
+GO:0010719,negative regulation of epithelial to mesenchymal transition,0.48440182,0.769408574,0.033025462,TRUE,TRUE,TRUE
+GO:0045833,negative regulation of lipid metabolic process,0.18368821,0.121754173,0.002573365,TRUE,TRUE,TRUE
+GO:1902932,positive regulation of alcohol biosynthetic process,0.10417416,0.127122268,0.004785066,TRUE,TRUE,TRUE
+GO:0045785,positive regulation of cell adhesion,0.092174981,0.007221971,0.000308024,TRUE,TRUE,TRUE
+GO:0010811,positive regulation of cell-substrate adhesion,0.005425891,0.032728738,0.000197003,TRUE,TRUE,TRUE
+GO:0050679,positive regulation of epithelial cell proliferation,0.141235696,0.020582155,1.59E-05,TRUE,TRUE,TRUE
+GO:0070374,positive regulation of ERK1 and ERK2 cascade,0.230593058,0.144765406,0.010554717,TRUE,TRUE,TRUE
+GO:0045927,positive regulation of growth,0.121990681,0.131461684,0.022785408,TRUE,TRUE,TRUE
+GO:0032024,positive regulation of insulin secretion,0.866083685,0.042679637,0.024400595,TRUE,TRUE,TRUE
+GO:0046889,positive regulation of lipid biosynthetic process,0.11568484,0.00031641,0.013073213,TRUE,TRUE,TRUE
+GO:1905954,positive regulation of lipid localization,0.408364228,0.052443294,0.01816469,TRUE,TRUE,TRUE
+GO:0032370,positive regulation of lipid transport,0.299938097,0.298193985,0.027638713,TRUE,TRUE,TRUE
+NA,positive regulation of MAPK cascade,NA,NA,0.027435136,TRUE,TRUE,TRUE
+GO:0045840,positive regulation of mitotic nuclear division,0.891547188,0.618180975,0.036021492,TRUE,TRUE,TRUE
+GO:0051785,positive regulation of nuclear division,0.683332111,0.779157898,0.03919657,TRUE,TRUE,TRUE
+GO:0046622,positive regulation of organ growth,0.985389538,0.496281553,0.019276927,NA,NA,NA
+NA,positive regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction,NA,NA,0.00031096,TRUE,TRUE,TRUE
+GO:0022407,regulation of cell-cell adhesion,0.562366237,0.005655532,0.000115028,TRUE,TRUE,TRUE
+GO:0070587,regulation of cell-cell adhesion involved in gastrulation,0.521368048,0.328821473,0.009405626,TRUE,TRUE,TRUE
+GO:0050678,regulation of epithelial cell proliferation,0.001946909,0.027182374,2.13E-05,TRUE,TRUE,TRUE
+GO:0010717,regulation of epithelial to mesenchymal transition,0.011392101,0.086846322,1.54E-05,TRUE,TRUE,TRUE
+GO:0070372,regulation of ERK1 and ERK2 cascade,0.424196357,0.065569611,0.003364666,TRUE,TRUE,TRUE
+GO:0046890,regulation of lipid biosynthetic process,0.586800211,3.11E-08,0.000385562,TRUE,TRUE,TRUE
+GO:0050994,regulation of lipid catabolic process,0.191281765,0.038914837,0.04199605,TRUE,TRUE,TRUE
+GO:1905952,regulation of lipid localization,0.784849845,0.039161042,0.02217781,TRUE,TRUE,TRUE
+GO:0032368,regulation of lipid transport,0.778962384,0.148002966,0.027583713,TRUE,TRUE,TRUE
+GO:0043405,regulation of MAP kinase activity,0.224681476,0.002419045,9.56E-05,TRUE,TRUE,TRUE
+GO:0097305,response to alcohol,0.002577376,0.028071313,0.010871778,TRUE,TRUE,TRUE
+GO:0070542,response to fatty acid,0.842658815,4.03E-06,9.79E-05,TRUE,TRUE,TRUE
+GO:0070482,response to oxygen levels,0.34233085,2.05E-05,0.010170274,TRUE,TRUE,TRUE
+GO:0071559,response to transforming growth factor beta,0.074944043,0.05389744,0.000113181,TRUE,TRUE,TRUE
+GO:0009410,response to xenobiotic stimulus,9.48E-06,1.79E-05,8.14E-05,TRUE,TRUE,TRUE
+GO:0060395,SMAD protein signal transduction,0.575134612,0.356301735,0.000746288,TRUE,TRUE,TRUE
+GO:0006694,steroid biosynthetic process,0.13916011,1.13E-09,0.001937076,TRUE,TRUE,TRUE
+GO:0008202,steroid metabolic process,0.06241224,1.47E-13,0.000125842,TRUE,TRUE,TRUE
+GO:0071604,transforming growth factor beta production,0.096687399,0.075508837,0.002501482,TRUE,TRUE,TRUE
+GO:0007179,transforming growth factor beta receptor signaling pathway,0.436481547,0.393838716,0.00026483,TRUE,TRUE,TRUE
+GO:0032905,transforming growth factor beta1 production,0.180144463,0.912620401,0.004710669,TRUE,TRUE,TRUE
