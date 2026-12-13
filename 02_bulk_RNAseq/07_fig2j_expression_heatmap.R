@@ -5,6 +5,21 @@
 # Generated tables: ../intermediate/bulk_RNAseq/Fig2/
 # Analysis and plotting parameters are unchanged from the source archive.
 
+# Sample labels correspond to those in Fig. 2j as follows:
+# iHp21-2, iHepD21-4 and iHp21-3 = fHep-pop
+# mHep-H6, mHep-3 and mHep-H3 = midHep-pop
+# stage30-4, stage31-4 and stage32-4 = aHep-pop
+# H9-231129 and H9-231208 = aHep-agg
+# asgr1_Clust0 = aHep
+# PH-3 and PHH-5 = PHH-1 and PHH-2, respectively
+# PHH (PY61 and PY51) = PHH_3 and PHH_4, respectively
+# CS167_Hepatocytes and CS170_Hepatocytes = PHHpb-1 and PHHpb-2, respectively
+# NFIA_clust3 = NFIA-3, NFIX_clust1 = NFIX-1
+# Takebe_HCLO_PeriCentral_Hepatocytes = HCLO-PC
+# Takebe_HCLO_PeriPortal_Hepatocytes = HCLO-PP
+# 3D_S5_1 and 3D_S5_2 = 3D-S5-1 and 3D-S5-2, respectively
+# dHHO (PY61 and PY51) = dHHO-1 and dHHO-2, respectively
+
 ## ---- Locate this script (Rscript / R --file / source) ----
 SCRIPT_DIR <- local({
   source_files <- vapply(sys.frames(), function(frame) {
