@@ -51,13 +51,19 @@ All paths are relative to the notebook. They are set in the first code cell of e
 | Fig. 2h, 2i, 2j | `02_bulk_RNAseq/02_fig2h-j_comparison_with_published_HLCs.ipynb` |
 | Fig. 3j, 3k, 3l | `04_DSP/01_fig3j-l_edfig11j_DSP_nodules.ipynb` |
 | Fig. 4a, 4c | `02_bulk_RNAseq/04_fig4a_fig4c_6C_component_withdrawal.ipynb` |
+| Fig. 4d | `03_ATACseq/05_fig4d_ATAC_GOBP_lollipop.R` |
 | Fig. 4e | `03_ATACseq/04_fig4e_RNA_vs_ATAC.ipynb` |
+| Fig. 4f | `03_ATACseq/07_fig4f_RNA_ATAC_GOBP_barplot.R` |
+| Fig. 4f | `03_ATACseq/08_fig4f_6C_ATAC_GOBP_barplot.R` |
+| Fig. 4f | `03_ATACseq/09_fig4f_motif_dotplot.R` |
 | Fig. 4g, 4h | `02_bulk_RNAseq/05_fig4g-h_nuclear_receptor_inhibitors.ipynb` |
 | Fig. 4i, 4j | `02_bulk_RNAseq/06_fig4i-j_FOS_FOSL1_overexpression.ipynb` |
 | Extended Data Fig. 5e | `05_RT-qPCR/01_edfig5e_RT-qPCR_heatmap.ipynb` |
 | Extended Data Fig. 6c | `02_bulk_RNAseq/03_edfig6c_edfig7a-c_stepwise_induction_RNAseq.ipynb` |
+| Extended Data Fig. 6d | `02_bulk_RNAseq/07_edfig6d_timecourse_heatmap.ipynb` |
 | Extended Data Fig. 7a, 7b, 7c | `02_bulk_RNAseq/03_edfig6c_edfig7a-c_stepwise_induction_RNAseq.ipynb` |
 | Extended Data Fig. 7d, 7e | `03_ATACseq/03_edfig7d-e_stepwise_differential_peaks.ipynb` |
+| Extended Data Fig. 8e | `03_ATACseq/05_edfig8e_ATAC_heatmap_PHH_vs_fHep_lost_peaks.ipynb` |
 | Extended Data Fig. 10a–d | `01_scRNAseq/02_fig2g_edfig10_integration_with_human_liver.ipynb` |
 | Extended Data Fig. 11j | `04_DSP/01_fig3j-l_edfig11j_DSP_nodules.ipynb` |
 
@@ -94,6 +100,22 @@ The analyses were run in Jupyter with the IRkernel on a Linux server, using thre
 | `r_env_v43` | 4.3.1 | `04_DSP/01_*` | NanoStringNCTools, GeomxTools, GeoMxWorkflows (Bioconductor 3.18), ggplot2, pheatmap, corrplot, ggrepel |
 
 Each notebook ends with `sessionInfo()`, which records exact package versions when the notebook is run.
+
+## Installation guide
+
+The software and packages used in this study are third-party tools. Users should install the required software and packages listed under Software environment before running the analyses. No additional installation time is required for the analysis scripts or notebooks once all dependencies are installed.
+
+## Demo
+
+To generate the gene expression heatmap shown in Fig. 2j using the provided data, run the following command from the repository root:
+
+```bash
+Rscript 02_bulk_RNAseq/07_fig2j_expression_heatmap.R
+```
+
+**Expected output:** Gene expression heatmaps in PDF and PNG formats.
+
+**Expected run time:** Approximately 2 seconds in the tested environment (Debian 13, R 4.5.0), excluding package installation.
 
 ## Notes
 
