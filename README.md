@@ -99,6 +99,8 @@ The analyses were run in Jupyter with the IRkernel on a Linux server, using thre
 | `ir` | 4.0.5 | `02_bulk_RNAseq/03_*`, `04_*`, `05_*`; `03_ATACseq/03_*` | DESeq2, sva, limma, pheatmap, clusterProfiler, ChIPseeker, TxDb.Hsapiens.UCSC.hg19.knownGene, EnrichedHeatmap, rtracklayer, circlize, openxlsx |
 | `r_env_v43` | 4.3.1 | `04_DSP/01_*` | NanoStringNCTools, GeomxTools, GeoMxWorkflows (Bioconductor 3.18), ggplot2, pheatmap, corrplot, ggrepel |
 
+**Hardware requirements.** The Fig. 2j demo runs on a standard CPU and does not require a GPU or other specialized hardware.
+
 Additional R packages used by the standalone scripts include `dplyr`, `tidyr`, `ggnewscale`, `AnnotationDbi`, `DOSE` and `GO.db`.
 
 Each notebook ends with `sessionInfo()`, which records exact package versions when the notebook is run.
